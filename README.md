@@ -49,12 +49,6 @@ The numerical experiments use exact simulated quantum probabilities without hard
 
 ## Installation
 
-Clone this repository:
-
-```bash
-git clone YOUR-REPOSITORY-URL
-```
-
 Install the required Python packages:
 
 ```bash
